@@ -83,7 +83,7 @@ choice, not a configuration detail:
    generate `AUTH_SECRET`:
 
    ```bash
-   npx auth secret
+   openssl rand -base64 32
    ```
 
 4. **Run it**
